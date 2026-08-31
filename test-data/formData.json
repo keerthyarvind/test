@@ -1,0 +1,9 @@
+{
+  "firstName": "Mahesh",
+  "lastName": "Test",
+  "email": "Mahesh.test@example.com",
+  "phone": "9486662812",
+  "city": "Chennai",
+  "status": "Active",
+  "customerType": "Premium"
+}
