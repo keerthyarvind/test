@@ -1,6 +1,6 @@
 import { test as base, expect } from '@playwright/test';
 import dotenv from 'dotenv';
-import LoginPage from '../Pages/loginPage.js';
+import LoginPage from '../pages/loginPage.js';
 
 dotenv.config({ path: './env/.env' });
 

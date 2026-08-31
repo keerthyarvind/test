@@ -4,15 +4,29 @@ class LoginPage extends BasePage {
   constructor(page) {
     super(page);
 
-    // Keep your existing locators here
+    this.username = page.getByRole('textbox', {
+      name: 'Username'
+    });
+
+    this.password = page.getByRole('textbox', {
+      name: 'Password'
+    });
+
+    this.loginButton = page.getByRole('button', {
+      name: 'Login'
+    });
   }
 
   async navigate() {
-    await this.page.goto('https://smarterp-wgaw.onrender.com/');
+    await this.page.goto(
+      'https://smarterp-wgaw.onrender.com/login.html'
+    );
   }
 
   async login(username, password) {
-    // Keep your existing locators/methods here
+    await this.username.fill(username);
+    await this.password.fill(password);
+    await this.loginButton.click();
   }
 }
 
